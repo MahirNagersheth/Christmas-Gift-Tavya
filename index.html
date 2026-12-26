@@ -65,7 +65,9 @@ h1{font-size:clamp(38px,8vmin,64px)}h2{font-size:clamp(28px,5.4vmin,42px)}
 .huge .shut{display:none}.huge.happy .shut{display:block}.huge.happy .eye{display:none}
 .meter{left:50%;top:172px;width:min(320px,76vw);height:22px;margin-left:calc(min(320px,76vw)/-2);border-radius:20px;background:#fff8;overflow:hidden}
 .meter i{display:block;height:100%;width:0;background:var(--red);border-radius:20px}
-.letter{left:50%;top:62px;width:min(600px,calc(100vw - 32px));transform:translateX(-50%);background:var(--cream);color:var(--ink);border-radius:10px;padding:clamp(18px,3.5vmin,34px);text-align:center;box-shadow:0 10px 0 #0003;max-height:46vh;overflow:auto;user-select:text;-webkit-user-select:text}
+.letter{left:50%;top:62px;width:min(600px,calc(100vw - 32px));transform:translateX(-50%);background:var(--cream);color:var(--ink);border-radius:10px;padding:clamp(18px,3.5vmin,34px);text-align:center;box-shadow:0 10px 0 #0003;max-height:calc(100vh - 160px - min(28vw,215px));overflow:auto;user-select:text;-webkit-user-select:text}
+.letter h1{font-size:clamp(28px,6.4vmin,48px)}
+@media(max-width:480px){.letter p{font-size:16px}}
 .letter p{white-space:pre-line;margin:12px 0 0;overflow-wrap:anywhere}
 .row{left:50%;bottom:84px;transform:translateX(-50%);display:flex;align-items:flex-end;justify-content:center;width:min(96vw,760px)}
 .row button{border:0;background:none;padding:0;flex:1}.row .me{flex:1.7;margin:0 -2%}
@@ -95,7 +97,7 @@ h1{font-size:clamp(38px,8vmin,64px)}h2{font-size:clamp(28px,5.4vmin,42px)}
 <script>
 {
 /* Names and letter: edit here. */
-const cfg={herName:'',myName:'',msg:`You just got a rainstorm, a choir, a tree, a sleigh and one very large cat.
+const cfg={herName:'Tavya',myName:'Mahir',msg:`You just got a rainstorm, a choir, a tree, a sleigh and one very large cat.
 The best part was opening them with you.
 Stay warm, stay wrapped up like a burrito, and have the purriest Christmas.`};
 const $=s=>document.querySelector(s),stage=$('#stage'),fx=$('#fx'),foot=$('#foot');
